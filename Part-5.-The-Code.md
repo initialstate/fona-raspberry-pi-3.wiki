@@ -1,4 +1,4 @@
-Now we're to the fun part. You can either copy the [fonagps.py](https://github.com/InitialState/fona-pi-zero/blob/master/fonagps.py) script over to your Pi manually, or you can clone it directly, but you'll want to have an internet connection for either option.
+Now we're to the fun part. You can either copy the [fonagps.py](https://github.com/initialstate/fona-raspberry-pi-3/blob/master/fonagps.py) script over to your Pi manually, or you can clone it directly, but you'll want to have an internet connection for either option.
 
 Let's give the script a brief look over.
 
@@ -56,7 +56,7 @@ The checkForFix() function starts a serial connection so that we can send AT com
 def checkForFix():
 	print "checking for fix"
 	# Start the serial connection
-	ser=serial.Serial('/dev/ttyAMA0', 115200, bytesize=serial.EIGHTBITS, parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, timeout=1)
+	ser=serial.Serial('/dev/serial0', 115200, bytesize=serial.EIGHTBITS, parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, timeout=1)
 	# Turn on the GPS
 	ser.write("AT+CGNSPWR=1\r")
 	ser.write("AT+CGNSPWR?\r")
@@ -88,7 +88,7 @@ The getCoord() function could be used to fetch any of the GPS data, but, in this
 # Read the GPS data for Latitude and Longitude
 def getCoord():
 	# Start the serial connection
-	ser=serial.Serial('/dev/ttyAMA0', 115200, bytesize=serial.EIGHTBITS, parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, timeout=1)
+	ser=serial.Serial('/dev/serial0', 115200, bytesize=serial.EIGHTBITS, parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, timeout=1)
 	ser.write("AT+CGNSINF\r")
 	while True:
 		response = ser.readline()
