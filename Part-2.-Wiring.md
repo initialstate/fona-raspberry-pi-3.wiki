@@ -4,7 +4,9 @@ Make sure that everything is powered down and unplugged before you start connect
 
 * Connect the Fona's GND to the Pi's GND (Row 2, Pin 3) **AND** the Fona's Key (I ended up soldering 3 tie lines together to do this, but you can prototype with a breadboard)
 
+<p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10930201/17076260/4b4fa9e8-5063-11e6-8529-f37c6aaac19e.jpg" width="300">
+</p>
 
 * Connect the Fona's Vio to the Pi's 3.3V power (Row 1, Pin 1)
 * Connect the Fona's TX to the Pi's RX (Row 2, Pin 5)
