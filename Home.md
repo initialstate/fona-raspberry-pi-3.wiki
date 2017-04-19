@@ -6,7 +6,7 @@ What if your Raspberry Pi 3 could access internet services from anywhere? What i
 
 Well, you'd have a pretty sweet start to any IoT project you can think of. And this tutorial's gonna help you do it.
 
-![Map](http://initialstate.uservoice.com/assets/99528303/TilesMapMulitple.gif)
+<p align="center"><img src="http://initialstate.uservoice.com/assets/99528303/TilesMapMulitple.gif"></p>
 
 ```
 Project level: Advanced Beginner
