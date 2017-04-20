@@ -5,7 +5,7 @@ Basically what this means is that you can give pretty much any device that can m
 
 When I called it a "neat little board" above, I meant little. Here's a picture of it next to the Pi:
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10930201/17033402/97b8c614-4f43-11e6-9a81-c1cbaf31edbd.jpg" width="300"></p>
+<img src="https://cloud.githubusercontent.com/assets/10930201/25248184/e364964a-25d2-11e7-89de-1e2f22ab08a1.JPG" width="300"></p>
 
 Getting it wired up and working is pretty much a cinch. I've adapted [Adafruit's instructions on tethering a Raspberry Pi 2 to the Fona](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/overview) to work on the Pi 3.
 
