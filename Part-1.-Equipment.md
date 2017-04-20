@@ -1,4 +1,4 @@
-![img_1156](https://cloud.githubusercontent.com/assets/10930201/17068048/8ae38a12-5003-11e6-86e5-20f7bfc71edd.JPG)
+![img_2073](https://cloud.githubusercontent.com/assets/10930201/25248131/b90548ea-25d2-11e7-81ea-0ac5e9b039f0.JPG)
 
 Here is a list of what you'll need along with links to where you can purchase them.
 
