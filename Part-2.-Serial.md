@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/10930201/17076267/aa518de4-5063-11e6-9be0-8b37cfddfc35.jpg" width="300" align="left">
+<img src="https://cloud.githubusercontent.com/assets/10930201/25248221/0e659880-25d3-11e7-956f-4013381a97b4.JPG" width="300" align="left">
 
 The Fona is just a bit tricky to setup with the Pi because it communicates with a serial connection (hence the UART pins, TX, RX). By default any Raspberry Pi uses its hardware serial pins for the kernel serial console, so this needs to be disabled.
 
