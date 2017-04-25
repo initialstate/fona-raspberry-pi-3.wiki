@@ -20,4 +20,6 @@ Approximate impressiveness: Immeasurable
 - learn how to access the Fona's built-in GPS 
 - setup the Pi 3 to collect GPS info and then stream it over a cellular connection
 
+_Note: This tutorial should also apply to the Pi Zero W. If you're looking to use just a Pi Zero, see [here](https://github.com/initialstate/fona-pi-zero)._
+
 [Part 1: Equipment >>](Part-1.-Equipment)
