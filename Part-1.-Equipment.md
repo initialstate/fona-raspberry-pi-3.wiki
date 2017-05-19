@@ -3,16 +3,17 @@
 Here is a list of what you'll need along with links to where you can purchase them.
 
 For the final product, you need:
-* **Raspberry Pi 3** (https://www.adafruit.com/product/3055)
-* **SD Card loaded with Raspbian Jessie** (https://www.adafruit.com/products/2767)
-* **Adafruit FONA 808 - Mini Cellular GSM + GPS Breakout** (https://www.adafruit.com/products/2542)
-* **Passive GPS Antenna** (https://www.adafruit.com/product/2460)
-* **GSM Antenna** (http://www.adafruit.com/product/1991)
-* **Lipoly Battery** (https://www.adafruit.com/product/1578)
-* **SIM Card (2G)** - we suggest using one from [Particle](https://store.particle.io/collections/electron) or [Ting](https://www.adafruit.com/product/2505)
-* **Portable Battery Charger** (https://www.amazon.com/Innogie-PPM900-6600mah-Smartphones-Tablets/dp/B00WU4NQT6/)
-* **Female-Female Tie Lines** (https://www.adafruit.com/products/266)
-* **Micro USB to USB cable** (https://www.amazon.com/Micro-USB-to-Cable/dp/B004GETLY2)
+- **Digi-Key's Pi 3 + Fona Tutorial Kit** ([https://www.digikey.com/en/product-highlight/i/initial-state/pi-3-fona-tutorial](https://www.digikey.com/en/product-highlight/i/initial-state/pi-3-fona-tutorial))
+    - Raspberry Pi 3 Model B
+    - 32 GB MicroSD Card
+    - Adafruit Fona 808 - Mini Cellular GSM + GPS Breakout
+    - Passive GPS Antenna
+    - GSM Antenna
+    - Lipoly Battery
+    - SIM Card (2G) 
+    - Portable Battery Charger
+    - Female-Female Tie Lines
+    - Micro USB to USB cable
 
 **_Something to consider_** - I scavenged the Lipoly battery, GSM antenna, and, most importantly, SIM card from a [Particle Electron kit](https://store.particle.io/?utm_source=homesite&utm_medium=Nav&utm_campaign=TopMenu#electron-3g-americas). I am a huge fan of Particle's data plan for small IoT devices and highly recommend getting a hold of one of their SIM cards.
 
